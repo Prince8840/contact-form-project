@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact Us</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="contact-box">
+        <h2>Contact Us</h2>
+
+        <form action="send_email.php" method="POST" onsubmit="return validateForm();">
+
+            <!-- Full Name -->
+            <input type="text" name="name" id="name" placeholder="Full Name">
+
+            <!-- Email -->
+            <input type="email" name="email" id="email" placeholder="Email Address">
+
+            <!-- Mobile -->
+            <input type="text" name="mobile" id="mobile" placeholder="Mobile Number">
+
+            <!-- Subject -->
+            <input type="text" name="subject" id="subject" placeholder="Subject">
+
+            <!-- Company (optional) -->
+            <input type="text" name="company" id="company" placeholder="Company / Organization (Optional)">
+
+            <!-- Message -->
+            <textarea name="message" id="message" placeholder="Your Message"></textarea>
+
+            <button type="submit">Send Message</button>
+
+        </form>
+    </div>
+
+    <!-- JS -->
+    <script src="js/validation.js"></script>
+
+</body>
+</html>
